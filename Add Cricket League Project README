@@ -1,0 +1,79 @@
+🏏 Cricket League Match Analytics | SQL Project
+
+📌 Project Overview
+
+This project focuses on analyzing a fictional T20 Cricket League consisting of 8 teams and 160 players using SQL.
+
+The main objective is to analyze team standings, player batting performance, bowling performance, and match data quality to generate meaningful business insights.
+
+🎯 Project Objectives
+
+- Analyze team wins and winning percentages.
+- Identify the Top 10 run scorers.
+- Find players with the highest batting strike rates.
+- Identify bowlers with the best bowling economy.
+- Detect invalid match records.
+- Identify the highest run scorer in each match.
+
+🗄️ Database Overview
+
+The database contains four tables:
+
+Table Name| Records| Description
+Teams| 8| Team information
+Players| 160| Player details
+Matches| 56| Match information
+Performances| 1,500| Player match performances
+
+🛠️ Tools & Technologies
+
+- MySQL Workbench
+- SQL
+- GitHub
+
+📊 SQL Analysis
+
+This project covers six SQL problems:
+
+1. Team Performance: Calculate total wins, matches played, and winning percentages.
+2. Top 10 Run Scorers: Find players with the highest total runs.
+3. Batting Strike Rate: Identify players with the highest strike rates (minimum 100 balls faced).
+4. Bowling Economy: Find bowlers with the lowest economy rates (minimum 10 overs).
+5. Data Quality Analysis: Detect invalid matches where both team IDs are identical.
+6. Match-wise Top Scorer: Identify the highest run scorer in each match using ROW_NUMBER().
+
+💡 Key Business Insights
+
+- Team win percentages help evaluate team performance.
+- Top run scorers help identify productive batsmen.
+- Strike rates measure batting efficiency.
+- Bowling economy helps evaluate bowling performance.
+- Data quality checks improve the accuracy of match statistics.
+- Match-wise top scorers highlight individual contributions.
+
+📂 Project Files
+
+- "queries.sql" – SQL queries for all six problems.
+- "insights.md" – Analysis results and business insights.
+- "README.md" – Project documentation.
+- "screenshots/" – Database ERD and query result screenshots.
+- "data/" – Dataset files.
+
+💻 SQL Skills Demonstrated
+
+- SELECT, WHERE, GROUP BY, ORDER BY
+- JOIN Operations
+- Aggregate Functions
+- CASE Statements
+- UNION ALL
+- Common Table Expressions (CTEs)
+- Window Functions (ROW_NUMBER)
+- Data Quality Analysis
+
+🏆 Final Outcome
+
+This project demonstrates practical SQL skills and the ability to analyze cricket league data, evaluate team standings, understand player performance, and generate data-driven insights.
+
+Author: Rohan Ansari
+
+Project: Cricket League Match Analytics
